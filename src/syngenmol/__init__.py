@@ -4,4 +4,4 @@ from .tokenizer import BuildingBlockTokenizer
 
 __all__ = ["BuildingBlockTokenizer"]
 
-__version__ = "v1.0.0"
+__version__ = "1.0.0"
